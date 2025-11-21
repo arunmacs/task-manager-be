@@ -1,0 +1,21 @@
+{
+  "name": "task-manager-be",
+  "version": "1.0.0",
+  "description": "personal task manager",
+  "main": "server.ts",
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "start": "node dist/server.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^24.10.1",
+    "mongoose": "^8.20.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "mongodb": "^7.0.0"
+  }
+}
