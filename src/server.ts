@@ -11,7 +11,7 @@ import connectDB from "./config/db";
 const port = dotEnvConfig.port;
 const app = express();
 
-const startServer = async() => {
+const startServer = async () => {
   try {
     // DB Connection
     await connectDB();
@@ -20,7 +20,12 @@ const startServer = async() => {
     app.use(
       cors({
         credentials: true,
-        origin: ["http://localhost:3000", "http://localhost:3001"],
+        origin: [
+          "http://localhost:3000",
+          "http://localhost:3001",
+          "http://localhost:5174",
+          "http://localhost:5173",
+        ],
         methods: ["GET", "POST", "PUT", "DELETE"],
         allowedHeaders: ["Content-Type", "Authorization"],
       })

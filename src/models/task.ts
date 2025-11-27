@@ -26,8 +26,8 @@ const taskSchema = new Schema<ITask>(
       enum: ["work", "personal", "general"],
       default: "general",
     },
-    dueDate: { type: Date },
-    userId: { type: Schema.Types.ObjectId, ref: "User", required: true },
+    dueDate: { type: String },
+    userId: { type: Schema.Types.ObjectId, ref: "User", required: false },
   },
   { timestamps: true }
 );

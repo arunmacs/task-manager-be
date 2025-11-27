@@ -1,12 +1,12 @@
 import { Router } from "express";
-import { getTaskById, getTasks } from "../controllers/taskController";
+import { createTask, deleteTask, getTaskById, getTasks, updateTask } from "../controllers/taskController";
 
 const taskRoutes: Router = Router();
 
 taskRoutes.get("/", getTasks);
 taskRoutes.get("/:id", getTaskById);
-taskRoutes.post("/", () => {});
-taskRoutes.put("/:id", () => {});
-taskRoutes.delete("/", () => {});
+taskRoutes.post("/", createTask);
+taskRoutes.put("/:id", updateTask);
+taskRoutes.delete("/", deleteTask);
 
 export default taskRoutes
